@@ -16,7 +16,7 @@ const MENU = {
     ["Huile large spectre 1000 mg", "en boutique", "Flacon pipette 10 ml, saveur naturelle, élaborée en France.", "huile-1000.webp"],
     ["Huile large spectre 2000 mg", "en boutique", "Flacon pipette 10 ml, saveur naturelle, élaborée en France.", "huile-2000.webp"],
     ["Huile large spectre 3000 mg", "en boutique", "Flacon pipette 10 ml, saveur naturelle, élaborée en France.", "huile-3000.webp"],
-    ["Huiles du soir", "en boutique", "Formulées pour votre rituel du soir, avec des ingrédients naturels.", ""],
+    ["Huiles du soir", "en boutique", "Formulées pour votre rituel du soir, avec des ingrédients naturels.", "huiles-soir.webp"],
   ],
   hash: [
     ["Résine de CBD", "en boutique", "Le hash CBD, pour ceux qui préfèrent la résine aux fleurs.", "hash.webp"],
@@ -25,14 +25,14 @@ const MENU = {
     ["Grinders", "en boutique", "Pour préparer vos fleurs avec soin. Plusieurs modèles et coloris.", "grinder.webp"],
     ["Feuilles Jumbo Bleu slim", "en boutique", "Feuilles à rouler fines, format slim.", "jumbo-bleu.webp"],
     ["Rouleaux Jumbo", "en boutique", "Feuilles à rouler en rouleau, à couper à la longueur voulue.", "jumbo-rolls.webp"],
-    ["Bangs", "en boutique", "Plusieurs modèles disponibles en boutique.", ""],
-    ["Briquets", "en boutique", "Pratiques et colorés.", ""],
+    ["Bangs", "en boutique", "Plusieurs modèles disponibles en boutique.", "bangs.webp"],
+    ["Briquets", "en boutique", "Pratiques et colorés.", "briquets.webp"],
   ],
   bienetre: [
     ["Roll-on 1000 mg", "en boutique", "Application locale, format nomade.", "roll-on.webp"],
-    ["Gels & baumes", "en boutique", "Formules à appliquer sur la peau, pour un moment de détente.", ""],
-    ["Boissons au CBD", "en boutique", "Rafraîchissantes, pour une pause détente.", ""],
-    ["Bonbons au CBD", "en boutique", "Une touche gourmande et sucrée.", ""],
+    ["Gels & baumes", "en boutique", "Formules à appliquer sur la peau, pour un moment de détente.", "baume.webp"],
+    ["Boissons au CBD", "en boutique", "Rafraîchissantes, pour une pause détente.", "boissons.webp"],
+    ["Bonbons au CBD", "en boutique", "Une touche gourmande et sucrée.", "bonbons.webp"],
   ],
 };
 const CAT_LABEL = { fleurs: "Fleurs", huiles: "Huiles", hash: "Résine", accessoires: "Accessoires", bienetre: "Bien-être & épicerie" };
